@@ -1,2 +1,2 @@
-# sushmithagudikandula
+# sushmitha gudikandula
 introduction to github
